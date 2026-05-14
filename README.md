@@ -1,11 +1,29 @@
 # voice2textReporter
 
-A generic, plug-and-play FastAPI module that accepts a voice note (audio file),
-transcribes it locally with [faster-whisper](https://github.com/SYSTRAN/faster-whisper),
-stores the audio in S3 or the local filesystem, persists the record with a timestamp,
-and returns structured JSON.
+![Python](https://img.shields.io/badge/python-3.11%2B-blue?logo=python)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi)
+![faster-whisper](https://img.shields.io/badge/faster--whisper-≥1.0-blueviolet)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Status](https://img.shields.io/badge/status-stable-brightgreen)
+
+> **Plug-and-play FastAPI module** — records a voice note, transcribes it **locally** with [faster-whisper](https://github.com/SYSTRAN/faster-whisper) (no API key, no cost), stores the audio in S3 or local filesystem, persists the record with timestamp and returns structured JSON.
 
 Drop it into **any** FastAPI project with a single `include_router()` call.
+
+---
+
+## Table of Contents
+
+- [Features](#features)
+- [Quick Start](#quick-start)
+- [Integration — add to your own FastAPI project](#integration--add-to-your-own-fastapi-project)
+- [API Endpoints](#api-endpoints)
+- [Environment Variables](#environment-variables)
+- [Model Size Guide](#model-size-guide)
+- [Project Structure](#project-structure)
+- [Running Tests](#running-tests)
+- [Documentation](#documentation)
+- [License](#license)
 
 ---
 
@@ -195,6 +213,21 @@ voice2TextReporter/
 pip install pytest httpx
 pytest tests/ -v
 ```
+
+---
+
+## Documentation
+
+Full documentation lives in the [`docs/`](docs/) folder:
+
+| Document | Description |
+|----------|-------------|
+| [docs/QUICKSTART.md](docs/QUICKSTART.md) | Step-by-step setup from zero to running server |
+| [docs/INTEGRATION.md](docs/INTEGRATION.md) | How to import and mount the module in any FastAPI project |
+| [docs/API_REFERENCE.md](docs/API_REFERENCE.md) | Complete endpoint reference with request/response schemas |
+| [docs/CONFIGURATION.md](docs/CONFIGURATION.md) | All environment variables explained in detail |
+| [docs/BACKENDS.md](docs/BACKENDS.md) | Storage and repository backend guide (local, S3, JSON, Firestore) |
+| [reverse-engineering-voice-transcription.md](reverse-engineering-voice-transcription.md) | Full reverse-engineering analysis of the original api-catatrack feature |
 
 ---
 
