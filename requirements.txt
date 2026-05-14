@@ -1,0 +1,26 @@
+# Core
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+python-multipart==0.0.9
+pydantic==2.7.0
+
+# Whisper (local transcription — free, no API key)
+faster-whisper>=1.0.0
+
+# Storage (optional — only needed for S3 backend)
+boto3==1.34.0
+
+# Repository (optional — only needed for Firebase backend)
+firebase-admin==6.5.0
+
+# Static files (used by the example app for local storage serving)
+aiofiles==23.2.1
+
+# Utilities
+python-dotenv==1.0.0
+httpx==0.27.0
+
+# Development / testing
+pytest==8.2.0
+pytest-asyncio==0.23.6
+httpx==0.27.0

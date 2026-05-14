@@ -1,0 +1,12 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+venv/
+voice2text_uploads/
+voice2text_records.json
+serviceAccountKey.json
+audit.log
+*.egg-info/
+dist/
+.pytest_cache/
